@@ -1,0 +1,168 @@
+{
+  "version": "6.0",
+  "nxVersion": "21.5.2",
+  "pathMappings": {},
+  "nxJsonPlugins": [],
+  "fileMap": {
+    "projectFileMap": {},
+    "nonProjectFiles": [
+      {
+        "file": "README.md",
+        "hash": "17660640030378712716"
+      },
+      {
+        "file": "docker-compose.yml",
+        "hash": "7323294232081656864"
+      },
+      {
+        "file": "package.json",
+        "hash": "15436637786546092403"
+      },
+      {
+        "file": "workspace/.editorconfig",
+        "hash": "5443105041930014821"
+      },
+      {
+        "file": "workspace/.gitignore",
+        "hash": "12386519344850325215"
+      },
+      {
+        "file": "workspace/.prettierignore",
+        "hash": "14688272390704683536"
+      },
+      {
+        "file": "workspace/.prettierrc",
+        "hash": "16267754514737964994"
+      },
+      {
+        "file": "workspace/.vscode/extensions.json",
+        "hash": "4637156562308165301"
+      },
+      {
+        "file": "workspace/.vscode/launch.json",
+        "hash": "15016442343267924190"
+      },
+      {
+        "file": "workspace/README.md",
+        "hash": "17517049869161296897"
+      },
+      {
+        "file": "workspace/apps/workspace-e2e/.spec.swcrc",
+        "hash": "18201067170784284381"
+      },
+      {
+        "file": "workspace/apps/workspace-e2e/eslint.config.mjs",
+        "hash": "2624537849564014525"
+      },
+      {
+        "file": "workspace/apps/workspace-e2e/jest.config.ts",
+        "hash": "13871036898212861859"
+      },
+      {
+        "file": "workspace/apps/workspace-e2e/package.json",
+        "hash": "10677919305550530610"
+      },
+      {
+        "file": "workspace/apps/workspace-e2e/src/support/global-setup.ts",
+        "hash": "10817858795115919263"
+      },
+      {
+        "file": "workspace/apps/workspace-e2e/src/support/global-teardown.ts",
+        "hash": "14210317125869451873"
+      },
+      {
+        "file": "workspace/apps/workspace-e2e/src/support/test-setup.ts",
+        "hash": "15521797170623961900"
+      },
+      {
+        "file": "workspace/apps/workspace-e2e/src/workspace/workspace.spec.ts",
+        "hash": "4579662685003779048"
+      },
+      {
+        "file": "workspace/apps/workspace-e2e/tsconfig.json",
+        "hash": "3627123861888115320"
+      },
+      {
+        "file": "workspace/apps/workspace/.spec.swcrc",
+        "hash": "18201067170784284381"
+      },
+      {
+        "file": "workspace/apps/workspace/eslint.config.mjs",
+        "hash": "2624537849564014525"
+      },
+      {
+        "file": "workspace/apps/workspace/jest.config.ts",
+        "hash": "18090639039385689785"
+      },
+      {
+        "file": "workspace/apps/workspace/package.json",
+        "hash": "16811187875981319939"
+      },
+      {
+        "file": "workspace/apps/workspace/src/assets/.gitkeep",
+        "hash": "3244421341483603138"
+      },
+      {
+        "file": "workspace/apps/workspace/src/main.ts",
+        "hash": "12003555863464044675"
+      },
+      {
+        "file": "workspace/apps/workspace/tsconfig.app.json",
+        "hash": "11194356268892782509"
+      },
+      {
+        "file": "workspace/apps/workspace/tsconfig.json",
+        "hash": "9214820933160915425"
+      },
+      {
+        "file": "workspace/apps/workspace/tsconfig.spec.json",
+        "hash": "5626006774251950194"
+      },
+      {
+        "file": "workspace/certs/cert.pem",
+        "hash": "17579767679226722114"
+      },
+      {
+        "file": "workspace/certs/idp.pem",
+        "hash": "13295916998864228058"
+      },
+      {
+        "file": "workspace/certs/key.pem",
+        "hash": "15561684354673806273"
+      },
+      {
+        "file": "workspace/eslint.config.mjs",
+        "hash": "10770449096712831357"
+      },
+      {
+        "file": "workspace/jest.config.ts",
+        "hash": "6870352021923392442"
+      },
+      {
+        "file": "workspace/jest.preset.js",
+        "hash": "9430166341120122740"
+      },
+      {
+        "file": "workspace/nx.json",
+        "hash": "11290472895450836482"
+      },
+      {
+        "file": "workspace/package-lock.json",
+        "hash": "12486934180776342204"
+      },
+      {
+        "file": "workspace/package.json",
+        "hash": "16529125295780199131"
+      },
+      {
+        "file": "workspace/tsconfig.base.json",
+        "hash": "18354715678938906743"
+      },
+      {
+        "file": "workspace/tsconfig.json",
+        "hash": "18181426617501029211"
+      }
+    ]
+  },
+  "externalNodesHash": "3244421341483603138"
+}

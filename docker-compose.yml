@@ -1,0 +1,14 @@
+services:
+  testsamlidp_idp:
+    image: kristophjunge/test-saml-idp:latest #this image is available on Docker Hub
+    container_name: testsamlidp_idp
+    ports:
+      - "8080:8080" #maps port 8080 on the host to port 8080 in the container; this is where the http idp web interface will be available
+      - "8443:8443" #analog to above, but for https
+    environment:
+    #defines the Entity ID for the Service Provider (SP) - unique identifier for the app
+    - SIMPLESAMLPHP_SP_ENTITY_ID=saml-poc
+
+    #defines the URLs for the Assertion Consumer Service (ACS) and Single Logout Service (SLS) endpoints of the SP
+    - SIMPLESAMLPHP_SP_ASSERTION_CONSUMER_SERVICE=http://localhost:4300/login/callback
+    - SIMPLESAMLPHP_SP_SINGLE_LOGOUT_SERVICE=http://localhost:4300/logout/callback
